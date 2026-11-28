@@ -1,47 +1,39 @@
 <img src="./images/github-banner.png" />
 
-Sou graduando no curso de Sistemas de Informação pela UFRRJ, estagiário em computação na Petrobras e desenvolvedor web Front-end, entusiasta das tecnologias JavaScript. 
+# Oi, eu sou o Lucyan 👋🏾
 
-No momento, meu foco de estudos é em React.js e em Node.js - em um futuro próximo, viso me tornar um desenvolvedor Full Stack.
-Sou aluno na [Rocketseat](https:/rocketseat.com) e desenvolvo projetos freelancer - aberto a oportunidades 🙋🏾‍♂️
+Estudante de Sistemas de Informação na UFRRJ. Gosto de usar tecnologia para criar
+soluções que resolvem problemas reais. Hoje faço isso com IA: agentes, automações e RAG.
 
-Também amo café, ouvir todo tipo de música e estou disponível para conexões e trocas de ideias!
+Hoje atuo na UFRRJ nas áreas de tecnologia, comunicação, dados e IA, desenvolvendo um assistente virtual com IA generativa no WhatsApp
+  (n8n + LLM + RAG + Docker) usado no atendimento institucional do DEFD/UFRRJ, analisando de dados acadêmicos para subsidiar decisões no Instituto de Ciências Exatas, e de muitas outras formas.
 
-📌 [Meu portifólio](https://lucyanovidio.vercel.app)
+## 🧰 Algumas tecnologias
+Python · JavaScript · n8n · Docker · RAG · Embeddings · Banco vetorial ·
+Groq API · Ollama · APIs REST · Webhooks · Power BI · Grafana
 
-<div align="center">
+### Outras
+Desenvolvimento web · React · HTML · CSS · Node · Express · SQL
 
- <div>
-   <img height="200px" width="400px" src="https://github-readme-stats.vercel.app/api?username=lucyanovidio&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=66cc00&icon_color=66cc00&text_color=c9d1d9&bg_color=0d1117"/>
-   <img height="200px" width="400px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucyanovidio&layout=compact&langs_count=7&hide_border=true&title_color=fff&icon_color=66cc00&text_color=fff&bg_color=0d1117"/>
- </div>
+## 🔬 Pesquisa e ensino
+- Pesquisador no PERERE/UFRRJ: vieses com discriminação racial em algoritmos de IA e letramento digital.
+- Criador do curso "IA na Educação" (CEAD/UFRRJ).
+
+ ## 💬 Minhas redes
  
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" width="52" alt="html5 logo" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" width="52" alt="css3 logo" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" width="52" alt="git logo" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" width="52" alt="nodejs logo"  />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="40" width="52" alt="react logo" />
-
- ### Minhas redes
- 
- <a href="https://linkedin.com/in/lucyanovidio">
+ <a href="https://linkedin.com/in/lucyanovidio2">
    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
- </a>
- <a href="https://lucyanovidio.vercel.app">
-   <img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" />
- </a>
- <a href="https://instagram.com/lucyanovidio">
-   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
- </a>
- <a href="https://twitter.com/lucyanovidio">
-   <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
  </a>
  <a href="https://api.whatsapp.com/send?phone=5521971602369&text=E%20aí!%20Vim%20do%20teu%20Github.%20Bora%20bater%20um%20papo?">
    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
  </a>
- <a href="https://discord.com/users/803410251427872779">
+  <a href="https://discord.com/users/803410251427872779">
    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" />
  </a>
- 
-</div>
+ <a href="https://instagram.com/lucyanovidio2">
+   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+ </a>
+  <a href="https://lucyanovidio.vercel.app">
+   <img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" />
+ </a>
+
