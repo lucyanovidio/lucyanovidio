@@ -1,5 +1,3 @@
-<img src="./images/github-banner.png" />
-
 # Oi, eu sou o Lucyan 👋🏾
 
 Estudante de Sistemas de Informação na UFRRJ. Gosto de usar tecnologia para criar
@@ -12,8 +10,7 @@ Hoje atuo na UFRRJ nas áreas de tecnologia, comunicação, dados e IA, desenvol
 Python · JavaScript · n8n · Docker · RAG · Embeddings · Banco vetorial ·
 Groq API · Ollama · APIs REST · Webhooks · Power BI · Grafana
 
-### Outras
-Desenvolvimento web · React · HTML · CSS · Node · Express · SQL
+**Outras:** Desenvolvimento web · React · HTML · CSS · Node · Express · SQL
 
 ## 🔬 Pesquisa e ensino
 - Pesquisador no PERERE/UFRRJ: vieses com discriminação racial em algoritmos de IA e letramento digital.
